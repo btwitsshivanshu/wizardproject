@@ -68,7 +68,7 @@ const Wizard = () => {
         <EnterDetails nextStep={nextStep} prevStep={prevStep} handleChange={handleChange} name={formData.name} email={formData.email} />
       )}
       {service === 'tickets' && step === 3 && (
-        <ConfirmBooking prevStep={prevStep} formData={formData} />
+        <ConfirmBooking prevStep={prevStep} formData={formData} service={service} />
       )}
 
       {service === 'insurance' && step === 1 && (

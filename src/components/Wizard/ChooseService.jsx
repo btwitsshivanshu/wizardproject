@@ -10,7 +10,7 @@ const services = [
 
 const ChooseService = ({ nextStep, handleService }) => (
   <div className="wizard-step">
-    <h2>Choose a Service</h2>
+    {/* <h2>Choose a Service</h2> */}
     <div className="service-list">
       {services.map(service => (
         <button
